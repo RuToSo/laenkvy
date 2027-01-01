@@ -1,3 +1,6 @@
+## 1.1.1 – 01.01.2027
+- Behoben: Der zusätzliche Bildschirm blieb in Windows stehen, obwohl kein Handy verbunden war. Länkvy schaltet ihn jetzt ganz ab und erst beim Start des Zweitmonitors wieder ein
+
 ## 1.1.0 – 01.01.2027
 - Neu: Zweitmonitor – das Handy zeigt den Bildschirm des PCs oder erweitert ihn, mit Berührung
 - Neu: Tastenpad – eigene Tasten am Handy für Kürzel, Programme, Webseiten und Texte am PC
