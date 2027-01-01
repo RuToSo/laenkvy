@@ -1,0 +1,10 @@
+Länkvy verbindet dein Android-Handy mit deinem Windows-PC, direkt im eigenen WLAN, verschlüsselt, ohne Konto und ohne Cloud.
+
+• Benachrichtigungen lesen und beantworten
+• SMS schreiben, Anrufe annehmen und wählen (gesprochen wird am Handy)
+• Fotos und Dateien in beide Richtungen kopieren
+• Bildschirm des Handys am PC zeigen und bedienen
+• Zweitmonitor: das Handy als zusätzlicher Bildschirm des PCs, mit Berührung
+• Tastenpad: eigene Tasten am Handy für Kürzel, Programme, Webseiten und Texte
+
+Du brauchst dazu Länkvy für Windows (Windows 10 ab 1903 oder Windows 11).

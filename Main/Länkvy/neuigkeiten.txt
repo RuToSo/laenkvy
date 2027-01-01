@@ -1,0 +1,12 @@
+## 1.1.0 – 01.01.2027
+- Neu: Zweitmonitor – das Handy zeigt den Bildschirm des PCs oder erweitert ihn, mit Berührung
+- Neu: Tastenpad – eigene Tasten am Handy für Kürzel, Programme, Webseiten und Texte am PC
+- Neu: Länkvy und Sidovy sind jetzt eine App, einmal koppeln reicht für alles
+
+## 1.0.1 – 31.12.2026
+- Behoben: Absturz der Android-App beim Start
+
+## 1.0.0 – 31.12.2026
+- Neu: Benachrichtigungen, SMS und Anrufe deines Handys am PC
+- Neu: Fotos und Dateien in beide Richtungen
+- Neu: Bildschirm des Handys am PC zeigen und bedienen
